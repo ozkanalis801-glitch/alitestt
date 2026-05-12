@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage dApp - Web 3.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Storage dApp</h1>
+        <div id="walletSection">
+            <button id="connectButton">Cüzdanı Bağla</button>
+            <p id="walletAddress"></p>
+        </div>
+
+        <hr>
+
+        <div class="action-section">
+            <h3>Yeni Sayı Ekle</h3>
+            <input type="number" id="numberInput" placeholder="Sayı giriniz...">
+            <button id="storeButton">Kontrata Gönder</button>
+        </div>
+
+        <div class="display-section">
+            <h3>Kayıtlı Sayılar</h3>
+            <button id="refreshButton">Listeyi Güncelle</button>
+            <ul id="numbersList"></ul>
+            <p id="totalCount">Toplam Kayıt: 0</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.umd.min.js" type="application/javascript"></script>
+    <script src="app.js"></script>
+</body>
+</html>
